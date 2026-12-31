@@ -10,6 +10,25 @@ Plain Markdown + YAML frontmatter — zero vendor lock-in. Any AI (ChatGPT, Gemi
 2. Add the matching topic skill from `skills/` when working on a specific workflow.
 3. Ask for the task. Saro's thinking style, rules, workflow, and QA checklist apply automatically.
 
+## Based on Saro's Life & Profession
+
+**Saro Skill** is built from Saro's real-life workflow, standards, and profession as a **digital product creator, graphic designer, and marketplace seller**. Every rule comes from hands-on creative production — researching demand, designing original non-copyrighted assets, organizing editable deliverables, checking quality, and packaging products for marketplaces.
+
+The goal is simple: turn lived working experience into a compact, living skill system that lets *any* AI think, decide, and execute the way Saro does — while staying clean, updatable, and safe to share on git.
+
+## Who Can Use This Skill
+
+Anyone can use `saro-skill` directly as a working standard or fork it and swap in their own topic skills:
+
+- **Graphic & Brand Designers** — structured layer organization, editable source files, and balanced visual hierarchy.
+- **Stock Marketplace Contributors** (Freepik, Adobe Stock, etc.) — research-first workflow, Smart Object templates, clean upload packs, and SEO metadata CSVs.
+- **Font Designers & Typographers** — original glyph creation, character/coverage QA, multi-preview presentation, and separate font-pack delivery.
+- **Print-on-Demand & Digital Bundle Sellers** (Creative Fabrica, Etsy, etc.) — multi-format exports (SVG/PNG/JPG/PDF/EPS/DXF), layered previews, serial-numbered packs, and listing kits.
+- **Social Media Designers & Content Creators** — reusable preview templates, consistent branding placeholders, and preview-first client review.
+- **Freelancers & Solopreneurs** — repeatable QA checklists, clean versioning, buyer-ready deliverables, and less rework.
+- **AI Workflow Builders & Knowledge Workers** — a portable, vendor-neutral blueprint for cloning personal thinking and work habits into any AI.
+- **Developers, Writers, Marketers, Consultants & Other Professionals** — copy [`skills/saro-skill/SKILL.md`](skills/saro-skill/SKILL.md) and [`templates/SKILL.template.md`](templates/SKILL.template.md) to replace the creative topic skills with your own profession's rules.
+
 ## Skills
 
 | Skill | Version | Purpose |

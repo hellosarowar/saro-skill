@@ -4,6 +4,7 @@ All notable changes to the **Saro Skill** repository. Newest first.
 
 ## 2026-12-31
 
+- `README.md`: Documented that Saro Skill is based on Saro's real-life profession (digital product creator, graphic designer, marketplace seller) and listed professions that can use or adapt it.
 - Reorganized and upgraded repo to **Saro Skill** (`saro-*`), compact and portable for any AI:
   - Added core personal clone skill: `skills/saro-skill/SKILL.md` (`v1.0.0`).
   - Added universal AI entrypoint: `AGENTS.md`.
